@@ -1,0 +1,9 @@
+# Jangan upload node_modules
+node_modules/
+
+# Jangan upload environment variables
+.env
+
+# File log dan cache
+*.log
+.DS_Store
